@@ -1,6 +1,6 @@
 ## emberOne/00
 
-![](doc/render.png)
+![EmberOne v6.1 hashboard with twelve BM1362AC ASICs](doc/render.png)
 
 A 100W open source ASIC Bitcoin mining hashboard.
 
