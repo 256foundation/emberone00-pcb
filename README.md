@@ -4,6 +4,8 @@
 
 A 100W open source ASIC Bitcoin mining hashboard.
 
+[Official emberOne website](https://emberone.org)
+
 - _Should_ reach 3.6 TH/s at about 33 J/TH
 - Wide 12-17VDC input voltage.
 - Separate, USB connected control board required.
